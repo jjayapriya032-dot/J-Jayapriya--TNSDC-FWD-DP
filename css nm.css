@@ -1,0 +1,40 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial, sans-serif;scroll-behavior:smooth;}
+
+/* Header */
+.site-header{
+  position:fixed;top:0;left:0;width:100%;
+  background:rgba(255,255,255,0.8);backdrop-filter:blur(8px);
+  padding:10px 20px;z-index:100;box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+.header-inner{display:flex;justify-content:space-between;align-items:center;}
+.main-nav a{margin-left:15px;text-decoration:none;font-weight:bold;color:#333;}
+.menu-btn{display:none;background:none;border:none;font-size:1.2rem;}
+
+/* Slide sections */
+.slide{height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;}
+
+/* Intro */
+.intro{background:linear-gradient(120deg,#ff9a9e,#fad0c4,#fad0c4,#fbc2eb,#a6c1ee);}
+.intro-inner{display:flex;flex-direction:column;align-items:center;text-align:center;}
+.intro-img{width:300px;max-width:80%;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,0.3);margin-bottom:20px;}
+.intro-text h2{font-size:2rem;margin-bottom:10px;}
+.intro-text span{color:#d63384;}
+
+/* About */
+.about{background:#fffacd;color:#333;text-align:center;}
+.about h2{margin-bottom:15px;font-size:2rem;}
+.about p{max-width:700px;line-height:1.6;}
+
+/* Works */
+.works{background:#d0f0ff;text-align:center;}
+.projects{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-top:20px;}
+.project{background:#fff;padding:15px;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);width:280px;}
+.project img{width:100%;border-radius:8px;margin-bottom:10px;}
+
+/* Contact */
+.contact{background:#ffe0f0;text-align:center;}
+.contact form{display:flex;flex-direction:column;gap:12px;width:300px;max-width:90%;}
+.contact input,.contact textarea{padding:10px;border:1px solid #ccc;border-radius:8px;}
+.contact button{padding:10px;border:none;border-radius:8px;background:#333;color:#fff;font-weight:bold;cursor:pointer;}
+#formStatus{margin-top:8px;font-size:0.9rem;}
